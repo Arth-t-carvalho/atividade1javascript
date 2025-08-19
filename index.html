@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testes de Javascript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <p class="firstP">Exercicios 04</p>
+
+    <!-- botoes -->
+    <button id="Button1" onclick="alert('CONFIRMADO!!!')">Confirma</button>
+    <button id="Button2" onclick="alert('CANCELADO!!!')">Cancela</button>
+    <button id="Button3" onclick="alert('LIMPO!!!')">Limpar</button>
+
+
+
+<p></p>
+
+<script>        document.write("<p class='secondP'>" + document.title + "</p>")
+</script>
+
+    <P id="imagemtext"><img id="imagem" onclick="textimagem()"
+            src="./_imagens/MaxPixel.freegreatpicture.com-Programming-Program-Source-Code-Code-Javascript-3337044.jpg" />
+    </P>
+    <button onclick="window.print()">Imprimir</button>
+
+
+    <script>
+        function textimagem() {
+            var elemento = document.getElementById("imagem");
+            alert("O JavaScript foi criado por Brendan Eich na Netscape em 1995, inicialmente com o nome de Mocha, depois LiveScript, e finalmente JavaScript. A linguagem foi projetada para adicionar interatividade às páginas web e permitir que os desenvolvedores criassem conteúdo dinâmico, sendo implementada pela primeira vez no navegador Netscape Navigator 2.0. Apesar do nome, JavaScript tem pouca relação com Java, e foi batizado assim para aproveitar a popularidade da linguagem Java na época. ")
+        }
+    </script>
+</body>
+
+</html>
